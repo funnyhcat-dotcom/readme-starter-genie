@@ -1,0 +1,40 @@
+{
+  "name": "readme-starter-genie",
+  "version": "0.1.0",
+  "description": "Generate practical README files from project structure.",
+  "type": "commonjs",
+  "bin": {
+    "readme-starter-genie": "src/index.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "check": "node --test && node src/index.js --help && node src/index.js --version",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "productivity"
+  ],
+  "author": "chuzu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chuzu/readme-starter-genie.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chuzu/readme-starter-genie/issues"
+  },
+  "homepage": "https://github.com/chuzu/readme-starter-genie#readme"
+}
